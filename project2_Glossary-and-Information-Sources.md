@@ -11,7 +11,7 @@ buttons:
 2>register_buttom: For a new user to click for registration. after clicking this button, the user will be directed to the registration page where the user has to type his/her name, password etc. in order to acquire a new account.  
 _________________________________________________________________________________________________________________
 
-main page________________________________________________________________________________________________
+main page  
  buttons:  
  1>profile(---> profile page)  
  2>borrow (--->borrow page)  
