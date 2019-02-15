@@ -16,17 +16,18 @@ ________________________________________________________________________________
 
 main page  
  buttons:  
- 1>profile(---> profile page)  
- 2>borrow (--->borrow page)  
- 3>own (----> own page)  
- 4>all (---> all page)  
- 5>request(---> request)  
+ 1>profile(---> profile page) where all info about the user are kept. Also, this is where to log out
+ 2>borrow (--->borrow page) the page where you can select the book you like to read and send your borrowing request  
+ 3>own (----> own page)  the page where you can all the books you have  
+ 4>all (---> all page) the page provides a view of all books available on this network.    
+ 5>request(---> request_center) this page is for user to handle his requests. Both user's sending requests(borrowing requests being sent the other users) and receiving requests (lending requests that come from other users who wish to borrow the user's books) are managed here.    
 
 _________________________________________________________________________________________________________________
 Resources:  
 https://www.youtube.com/watch?v=dFlPARW5IX8&t=1939s  
 https://www.youtube.com/watch?v=6ow3L39Wxmg&t=1094s  
 https://www.youtube.com/watch?v=rdGpT1pIJlw&t=2795s  
-https://www.youtube.com/watch?v=Hl-zzrqQoSE&list=PLFE2CE09D83EE3E28
+https://www.youtube.com/watch?v=Hl-zzrqQoSE&list=PLFE2CE09D83EE3E28  
+https://www.youtube.com/watch?v=45gq0Q8GFMM
 
 
