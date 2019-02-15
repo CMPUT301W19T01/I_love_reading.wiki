@@ -1,3 +1,4 @@
+![](https://github.com/CMPUT301W19T01/I_love_reading/blob/master/doc/storyBoard.png)
 When users open this app, it shows the login/register screen. If users click "REGISTER" button, the app jumps to the register screen and prompts users to enter their emails usernames and passwords to create accounts. After creating accounts or logging in successfully, the app shows users' profile by default. There are five buttons always shown at the bottom of this page: Profile, Own, Borrow, All and Request, 
 On the screen of profile, it shows this user's account information and two buttons: scanner and reset. The button "RESET" allows user to reset user's password. The button "SCANNER" is used to users scan books' codes. Then users could hand over or receive a book by scanning the book ISBN code. As for the account information, users could see their usernames, emails, the number of books this user owned and the number of the books this user borrowed. 
 
