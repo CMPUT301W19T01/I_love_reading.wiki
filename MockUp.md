@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W19T01/I_love_reading/blob/master/doc/MockUp1.png)
+![](https://github.com/CMPUT301W19T01/I_love_reading/blob/master/COMPUT%20301%20Project.png)
