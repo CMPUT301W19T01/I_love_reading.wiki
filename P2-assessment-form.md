@@ -3,6 +3,6 @@
 |Chenyu Cao|   |    |
 |Xingran Fang|   |    |
 |Yang Du|  Design list view |   |
-|NAME4|   |    |
+|Puyuan Liu| Detail view of books  |    |
 |NAME5|   |    |
 |NAME6|    |     |
