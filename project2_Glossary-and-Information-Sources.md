@@ -1,3 +1,5 @@
+(Will be updated as the project progresses.)  
+
 User's roles:  
 1>Borrower
 2>BookOwner/lender
