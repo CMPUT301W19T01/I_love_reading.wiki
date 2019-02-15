@@ -2,7 +2,7 @@
 |----|-----|----|
 |Chenyu Cao|   |    |
 |Xingran Fang|   |    |
-|NAME3|   |   |
+|Yang Du|   |   |
 |NAME4|   |    |
 |NAME5|   |    |
 |NAME6|    |     |
