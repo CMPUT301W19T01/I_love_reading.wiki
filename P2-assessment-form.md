@@ -5,4 +5,4 @@
 |Yang Du|  Design list view，Glossary and Information Sources | watched youtube about firebase and start layout design  |
 |Puyuan Liu| Detail view of books，Release Planning  |    |
 |Bo Zhu|  mockup | discuss with Xingran Fang for user story   |
-|NAME6|    |     |
+|Yifei Bai| Finished Story Board   |     |
