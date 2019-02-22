@@ -30,6 +30,8 @@ https://www.youtube.com/watch?v=dFlPARW5IX8&t=1939s
 https://www.youtube.com/watch?v=6ow3L39Wxmg&t=1094s  
 https://www.youtube.com/watch?v=rdGpT1pIJlw&t=2795s  
 https://www.youtube.com/watch?v=Hl-zzrqQoSE&list=PLFE2CE09D83EE3E28  
-https://www.youtube.com/watch?v=45gq0Q8GFMM
+https://www.youtube.com/watch?v=45gq0Q8GFMM  
+https://www.youtube.com/watch?v=GqsQLoQ-6MI  
+https://www.youtube.com/watch?v=bgIUdb-7Rqo  
 
 
