@@ -484,6 +484,7 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 | | 2.1 System return to book’s information interface, nothing changed.|
 
 `US 08.03.01`As an owner or borrower, I want to view any attached photograph for a book.
+
 | Title | Information |
 | --- | --- |
 | Use Case Name| US 08.03.01 |
@@ -534,3 +535,57 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 |Basic Flow | 1. Click the information of the book request.|
 | | 2. The location will be shown on the interface. |
 |Exception | None.|
+
+**Wow_1**
+
+`US 10.01.01`As a borrower, I want to write a comment while returning the book.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 10.01.01 |
+| Participating Actor |borrower  |
+|Goal |Write a comment while returning the book. |
+| Trigger| Once scanning the ISBN code successfully.|
+| Precondition|You borrowed the book and have not returned. |
+| Postcondition| On success, the comment will be shown on the book’s information page.|
+|Basic Flow | 1. System prompts borrower to enter comments.|
+| |2. Borrower submits the comment.  |
+|  | 3. The comment can be find on the book’s information page.|
+|Exception |2. Borrower does not enter anything, and click submit. |
+| |2.1 Nothing will be saved for the book’s comment.|
+
+`US 10.02.01`As a borrower/owner, I want to see the comment of a book.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name|US 10.02.01  |
+| Participating Actor |borrower/owner  |
+|Goal |See the comment of a book. |
+| Trigger|Click a book. |
+| Precondition| |
+| Postcondition| On success, you can see the comments on the book’s information page. |
+|Basic Flow |1. borrower/owner click the book which he/she wants to view |
+| |2. System will show the interface of book’s information  |
+|  | 3. On the bottom of the interface, you can see the comments. |
+|Exception |3. Nobody wrote the comment for the book before. |
+| | 3.1 Nothing will be shown in the comment part.|
+
+**Wow_2**
+
+`US 11.01.01`As a borrower, I want to see some recommended books when I do not know what to look for.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 11.01.01 |
+| Participating Actor |borrower  |
+|Goal |See some recommended books when I do not know what to look for. |
+| Trigger|Click the button “recommend”. |
+| Precondition|The borrower has borrowed at least one book before. |
+| Postcondition|On success, you can see some recommended books on the screen. |
+|Basic Flow |1. Borrower clicks the button “recommend”  |
+| |2. Some bubbles which contain book’s name will appear on the screen.  |
+|  | 3. Borrower click one of the bubbles which he/she is interested.. |
+| |4. The book’s information page will be shown on the screen. |
+|Exception |3. Borrower cannot find any book which he/she is interested. |
+| |3.1 Borrower click the any place on the screen except the bubbles. |
+| | 3.2 The system will return to the book list.|
