@@ -352,3 +352,185 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 |  | 3. The system will show the requests information, which has book’s description and owner username. |
 |Exception |None. |
 
+**Borrowing**
+
+`US 06.01.01`As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 06.01.01 |
+| Participating Actor |Owner|
+|Goal |Hand over a book by scanning the book ISBN code and denoting the book as borrowed |
+| Trigger|Owner  clicks the button “scan”(icon) on profile. |
+| Precondition|The book in “Available” status. |
+| Postcondition|On success, the book will transfer to “borrowed” status.|
+|Basic Flow |1. System shows the scanning interface. |
+| | 2. Owner scans the ISBN code on book. |
+|  |3. System will show “successful” message.|
+| | 4. The book will transfer to borrowed status.|
+|Exception |2. The ISBN code is unavailable.|
+| |2.1. An error message will come out.|
+| | 2.2  System return to step 1.|
+
+`US 06.02.01`As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 06.02.01 |
+| Participating Actor |Borrower |
+|Goal | Receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|
+| Trigger|Borrower   clicks the button “scan”(icon) on profile.|
+| Precondition|The book in “Available” status. |
+| Postcondition| On success, the book will transfer to “borrowed” status.|
+|Basic Flow |1. System shows the scanning interface. |
+| | 2. Borrower scans the ISBN code on book |
+|  | 3. System will show “successful” message. |
+| | 4. The book will transfer to borrowed status.|
+|Exception |2. The ISBN code is unavailable. |
+| |2.1. An error message will come out. |
+| | 2.2  System return to step 1.|
+
+`US 06.03.01`As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
+| Title | Information |
+| --- | --- |
+| Use Case Name|US 06.03.01|
+| Participating Actor | borrower |
+|Goal |View a list of books I am borrowing, each book with its description and owner username |
+| Trigger|Click the icon borrow at the bottom of the screen |
+| Precondition|I am borrowing at least one book. |
+| Postcondition|On success, the borrower will see the books’ information on screen. |
+|Basic Flow | 1. The borrower clicks the icon borrow at the bottom of the screen.|
+| |2. The system will show all the books which he/she is borrowing in a list(only the book’s name)  |
+|  | 3. The borrower click a book in the list. |
+| | 4. The book’s whole information will be shown on the screen.|
+|Exception | None.|
+
+**Returning**
+
+`US 07.01.01`As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 07.01.01 |
+| Participating Actor |Borrower  |
+|Goal |Hand over a book which I borrowed by scanning the book ISBN code to denote the book as available |
+| Trigger|Borrower clicks the button “scan”(icon) on profile. |
+| Precondition|The book is in “borrowed” status. |
+| Postcondition|On success,  the book will transfer to available status. |
+|Basic Flow |1. System shows the scanning interface. |
+| |2. Borrower scans the ISBN code on book.|
+|  | 3. System will show “successful” message. |
+| | 4. The book will transfer to available status.(after both owner and borrower have scanned it)|
+| | |
+|Exception | 2. The ISBN code is unavailable.|
+| |2.1. An error message will come out. |
+| |2.2  System return to step 1. |
+
+`US 07.02.01`As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 07.02.01 |
+| Participating Actor | Owner of the book |
+|Goal |Receive a returned book by scanning the book ISBN code to confirm I have it available |
+| Trigger| Owner click the button “scan”(icon) on profile.|
+| Precondition|The book is in “borrowed” status. |
+| Postcondition|On success, the book will transfer to available status. |
+|Basic Flow | 1. System shows the scanning interface.|
+| |2. Owner scans the ISBN code on book.|
+|  | 3. System will show “successful” message. |
+| | 4. The book will transfer to available status.|
+|Exception |2. The ISBN code is unavailable. |
+| | 2.1. An error message will come out|
+| |2.2  System return to step 1. |
+
+**Photographs**
+
+`US 08.01.01`As an owner, I want to optionally attach a photograph to a book of mine.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name|US 08.01.01  |
+| Participating Actor |Owner of the book  |
+|Goal |Optionally attach a photograph to a book |
+| Trigger|The owner press the button “ADD PHOTO” |
+| Precondition|The book belongs to the right owner. |
+| Postcondition| On success, the photograph will be shown in the book’s  information|
+|Basic Flow |1. System prompts owner to choose a photo, there is two buttons on the bottom which are “submit” and “cancel”.|
+| | 2. Owner submits the photo. |
+|  | 3. System return to the book’s information interface, people can see the photo in the book’s information. |
+| | |
+| | |
+|Exception | 2a. If the type of the file which user chooses is not acceptable|
+| | 2a.1 System displays an error|
+| |2a.2 System returns to step1 |
+| | 2b. If the type owner click button “cancel”|
+| |2b.1 System return to book’s information interface.|
+
+`US 08.02.01`As an owner, I want to delete any attached photograph for a book of mine.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 08.02.01 |
+| Participating Actor | Owner of the book |
+|Goal |Delete an specific photograph for his/her book |
+| Trigger|Owner long_time_click the photo which he/she wants to delete. |
+| Precondition|There exists some photos. |
+| Postcondition|On success, the specific photo will disappear from the book’s information. |
+|Basic Flow |1. The system will ask “Do you want to delete this photograph?”, and there are two buttons on the bottom with are “YES” and “NO”. |
+| | 2. Owner chooses “YES”. |
+|  |3. System return to book’s information interface, there is no that deleted photo any more.  |
+|Exception |2. Owner choses “NO” |
+| | 2.1 System return to book’s information interface, nothing changed.|
+
+`US 08.03.01`As an owner or borrower, I want to view any attached photograph for a book.
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 08.03.01 |
+| Participating Actor | Owner or borrower |
+|Goal |View any attached photograph for a book |
+| Trigger|Owner or borrower click the photograph |
+| Precondition| |
+| Postcondition| The specific photo will show in full screen|
+|Basic Flow |1. System show the photo in full screen. |
+|Exception | None.|
+
+**Location**
+
+`US 09.01.01`As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name|US 09.01.01  |
+| Participating Actor | Owner of the book  |
+|Goal | Decide a location on map of where to receive a book.|
+| Trigger| Owner click the “edit” button in profile interface under location.|
+| Precondition| The owner accept the request on the book.|
+| Postcondition| On success, the location will be shown on the accepted request information page.|
+|Basic Flow |1. System prompts the map of earth. |
+| | 2. Owner chooses the country, province, and city. |
+|  | 3. System will show the city’s map instead of the earth’s.|
+| | 4. The owner types the whole address of the location.|
+| |5. The owner submit the address. |
+| | 6. The address will be shown on the accepted request information page.|
+|Exception |4a. The owner click a place on the map.|
+| |4a.1 The system will show the address of that clicked point.|
+| |4a.2 The owner submit the address |
+| |4a.3 return to step 6 |
+| | 4b. The owner typed a wrong location which does not exist in that city.|
+| | 4b.1 System will show an error|
+| |4b.2 Return step3 | 
+
+`US 09.02.01`As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
+
+| Title | Information |
+| --- | --- |
+| Use Case Name| US 09.02.01 |
+| Participating Actor |Borrower of the book|
+|Goal | View the geo location of where to receive a book he/she will be borrowing.|
+| Trigger| Click the accepted request information of that book.|
+| Precondition|The borrowing request is already be accepted. |
+| Postcondition| On success, the borrower can see the details of location on the page of accepted request information of the book.|
+|Basic Flow | 1. Click the information of the book request.|
+| | 2. The location will be shown on the interface. |
+|Exception | None.|
