@@ -1,1 +1,0 @@
-Firebase playlist on youtube: https://www.youtube.com/user/Firebase
