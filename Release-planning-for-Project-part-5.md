@@ -6,15 +6,23 @@ What we've done in part5:
 5. Modify request.(By April 1st)
 Those parts above are finished as we expected in part4.
 
+
 What's we add:
 1. An animation when the app is open.
 2. Add more info in profile.
 3. fix problem of "edit_profile" which we didn't notice last time. 
 
+The problem left:
+1. All the users can make comments to a book, whether it is better to let only borrower to comment?
+2. Hard to check if the owner and borrower is honest and reliable, may be we should rate the users too.
+3.
+
+
 If we have more time, we will:
 1. Try to add "change theme" function, add some new xml file in layout.
 2. Improve UI design
 3. Try to add more function in the app (for example online chat and following, etc)
+
 
 After the project is due, we will:
 1. delete the database, test the app with teammate using many account.(April 2nd)
