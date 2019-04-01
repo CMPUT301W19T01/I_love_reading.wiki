@@ -12,10 +12,12 @@ What's we add:
 2. Add more info in profile.
 3. fix problem of "edit_profile" which we didn't notice last time. 
 
-The problem left:
+The problem left to think about(consider future planning of this app):
 1. All the users can make comments to a book, whether it is better to let only borrower to comment?
 2. Hard to check if the owner and borrower is honest and reliable, may be we should rate the users too.
-3.
+3. The watch list function, send message to users who have that book in watch list. 
+4. The requests should be displayed based on the book (One book has a lot of requests).
+5. The owner chooses which request to accept, based on what? (default based on time? or #of books borrowed or rating) 
 
 
 If we have more time, we will:
