@@ -1,0 +1,1 @@
+This app aims to provide users an online platform to exchange books and made friends.
