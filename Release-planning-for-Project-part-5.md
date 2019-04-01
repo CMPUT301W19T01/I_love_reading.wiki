@@ -9,6 +9,7 @@ Those parts above are finished as we expected in part4.
 What's we add:
 1. An animation when the app is open.
 2. Add more info in profile.
+3. fix problem of "edit_profile" which we didn't notice last time. 
 
 If we have more time, we will:
 1. Try to add "change theme" function, add some new xml file in layout.
@@ -16,3 +17,6 @@ If we have more time, we will:
 3. Try to add more function in the app (for example online chat and following, etc)
 
 After the project is due, we will:
+1. delete the database, test the app with teammate using many account.(April 2nd)
+2. If there exists some small bugs, debug and fix (though this part may not be included for marking)(by April 4th)
+3. Practice the demo presentation with teammates (April 3rd at 16.00) 
